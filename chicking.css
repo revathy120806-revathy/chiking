@@ -1,3 +1,10 @@
+body{
+padding: 0px;
+margin: 0px;
+
+}
+
+
 
 .titlebar{
   width: 100%;
@@ -10,14 +17,14 @@ position: sticky;
 width: 815px;
 height: 166px;
 background-color: #707070;
-margin: auto;
+margin:auto
 }
 
 .firstrow{
-
-width:652px;
+Display:flex;
+width:978px;
 height: 133px;
-
+justify-content: space-between;
 
 
 }
@@ -32,25 +39,132 @@ position: relative;
 }
 
 .halal{
-
+font-family: lulo-clean-w01-one-bold, sans-serif;
+font-size: 11px;
+color: white;
+font-weight: 600px;
+font-weight: 1000;
+letter-spacing: 3px;
+transform: rotateZ(-5deg);
+position: absolute;
+top:50px;
+left:20px;
 
 }
 
 .like{
 Display:flex;
-width:58.01px;
-height:20px;
+width:51px;
+height:17px;
 gap: 0px;
-
+justify-content: center;
 
 }
 .like_image{
-width:58.01px;
-height: 20px;
+width:15px;
+height: 13.8px;
   background-image: url('https://static.xx.fbcdn.net/rsrc.php/v4/yD/r/FEppCFCt76d.png');
 background-size:auto;
 background-repeat: no-repeat;
-word-spacing: 10px;
+
 display: flex;
-padding-left: 10px;
+border:1px solid  #4267b2;
+background-color: #4267b2;
+position: absolute;
+top:15px;
+right:357px;
+border-top-left-radius: 3px;
+border-bottom-left-radius: 3px;
+padding-bottom: 3px;
+
+
 }
+.likespan{
+border: 3px;
+background-color: #4267b2;
+color: white;
+position: absolute;
+top:15px;
+right:327px;
+padding: 1px 8px 3.9px 0px;
+border-bottom-right-radius: 3px;
+border-top-right-radius:3px ;
+
+font-family: Helvetica, Arial, sans-serif;
+font-size: 12px;
+}
+.banner{
+ width:146px;
+ height:90px;
+margin-left: 150px;
+position: absolute;
+top:30px;
+left:170px;
+}
+
+.bannerimage{
+  width:315px;
+  height:100%;
+background-image: url('b08816_00b19dec3d48430fb7987acd22e88c24~mv2.avif');
+background-size: cover;
+position: absolute;
+
+}
+
+.socialmedia{
+  display: flex;
+width:182px;
+height:133px ;
+justify-content: space-around;
+
+}
+.socialmediasize{
+
+  height:39px;
+  width:39px;
+  display: flex;
+  font-size: 30px;
+ position:absolute;
+top:50px;
+
+
+}
+
+
+.secondrow{
+
+  display:flex;
+  height: 30px;
+  
+}
+
+button{
+  height: 33px;
+  width:160px;
+background-color:#fa3425;
+opacity:2;
+border: none;
+font-size: 18px;
+color: white;
+font-family:open sans condensed,sans-serif;
+font-weight: lighter;
+}
+
+.facebook{
+
+  position:absolute;
+right:60px
+
+}
+.youtube{
+position: absolute;
+right:5px
+
+}
+.instagram{
+position: absolute;
+left:50px
+
+}
+
+
