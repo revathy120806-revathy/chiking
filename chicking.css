@@ -37,6 +37,39 @@ height: 133px;
 position: relative;
 
 }
+.halalsymbol{
+
+width:69px;
+height: 69px;
+background-image:url("symbol.jpg") ;
+background-size: cover;
+position: absolute;
+top:20px;
+left:10px;
+
+animation-name:halal;
+animation-duration: 5s;
+animation-iteration-count: 1;
+animation-direction: normal;
+animation-timing-function: linear;
+animation-delay: 1s;
+animation-fill-mode: both;
+
+}
+
+@keyframes halal{
+ 0%{
+opacity: 0;
+
+
+ }
+
+ 100%{transform: scale(1.2);
+
+opacity: 1;
+ }
+
+}
 
 .halal{
 font-family: lulo-clean-w01-one-bold, sans-serif;
@@ -51,6 +84,7 @@ top:50px;
 left:20px;
 
 }
+
 
 .like{
 Display:flex;
@@ -167,4 +201,18 @@ left:50px
 
 }
 
+#box{
+width:1800px;
+height: 500px;
+display: flex;
+position: relative;
+}
 
+.hero{
+  
+width:200px;
+height:200px;
+position:absolute;
+left:50%;
+top:30%;
+}
